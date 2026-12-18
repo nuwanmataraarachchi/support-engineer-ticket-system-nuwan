@@ -6,7 +6,7 @@
 
 This guide covers five common issues that may happen during development or while using the ticket management system. It includes basic checks to identify the cause before making changes.
 
----
+---.
 
 ## 1. Validation errors are not showing in React
 
